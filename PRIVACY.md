@@ -36,7 +36,7 @@ If this policy changes, the updated version will be posted in this repository wi
 ### 7. Contact
 If you have any questions about this privacy policy, please contact:
 
-> your-email@example.com
+> liushuanliu@126.com
 
 ---
 
@@ -70,4 +70,4 @@ TimeStudyStudio（以下简称“本应用”）**完全在您的设备本地运
 ### 7. 联系方式
 如对本隐私政策有任何疑问，请联系：
 
-> your-email@example.com
+> liushuanliu@126.com
